@@ -1,0 +1,7 @@
+{
+  "name": "China Airlines Corporate Portal",
+  "description": "A high-end, interactive corporate portal for China Airlines featuring fleet statistics, sustainability materiality matrix, market competitiveness analysis, and an AI-powered ESG assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
